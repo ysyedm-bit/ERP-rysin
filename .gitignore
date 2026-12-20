@@ -4,3 +4,6 @@ node_modules
 .env.local
 .vercel
 coverage
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+next-env.d.ts
